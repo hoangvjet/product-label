@@ -1,0 +1,14 @@
+deployAs:
+  - name: product-label
+    applicationType: merchant-center-custom-application
+    configuration:
+      standardConfiguration:
+        - key: CUSTOM_APPLICATION_ID
+          description: Merchant Center Custom Application ID
+          required: true
+        - key: ENTRY_POINT_URI_PATH
+          description: Application entry point
+          required: true
+        - key: CLOUD_IDENTIFIER
+          description: commercetools cloud region
+          default: gcp-au

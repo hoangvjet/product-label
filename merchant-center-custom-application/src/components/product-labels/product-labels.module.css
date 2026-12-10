@@ -1,0 +1,338 @@
+.app {
+  color: #1b1b1b;
+  margin: 0 auto;
+  max-width: 1440px;
+}
+
+.pageHeader,
+.cardHeading,
+.sectionHeading,
+.formActions {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.pageHeader {
+  margin-bottom: 24px;
+}
+
+.pageHeader h1 {
+  margin: 0 0 6px;
+}
+
+.pageHeader p,
+.sectionHeading p {
+  color: #687078;
+  margin: 0;
+}
+
+.layout {
+  align-items: start;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(250px, 0.8fr) minmax(500px, 2fr);
+}
+
+.listCard,
+.editor,
+.appearanceCard,
+.generalSection {
+  background: #fff;
+  border: 1px solid #d9dee3;
+  border-radius: 8px;
+}
+
+.listCard,
+.editor {
+  min-width: 0;
+}
+
+.cardHeading {
+  border-bottom: 1px solid #e8ebed;
+  min-height: 68px;
+  padding: 14px 18px;
+}
+
+.cardHeading h2,
+.sectionHeading h3,
+.generalSection h3 {
+  font-size: 16px;
+  margin: 0 0 4px;
+}
+
+.cardHeading span {
+  color: #687078;
+  font-size: 12px;
+}
+
+.labelList {
+  padding: 8px;
+}
+
+.labelRow {
+  align-items: center;
+  border-bottom: 1px solid #edf0f2;
+  display: flex;
+  gap: 8px;
+  padding: 4px;
+}
+
+.labelRow:last-child {
+  border-bottom: 0;
+}
+
+.selectedRow {
+  background: #f2f8fb;
+  border-radius: 6px;
+}
+
+.labelSummary {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  text-align: left;
+}
+
+.labelName,
+.labelMeta {
+  display: block;
+}
+
+.labelName {
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.labelMeta {
+  color: #687078;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: 12px;
+  gap: 12px;
+  margin-top: 5px;
+}
+
+.deleteButton,
+.textButton {
+  background: transparent;
+  border: 0;
+  color: #176b87;
+  cursor: pointer;
+  padding: 8px;
+}
+
+.deleteButton {
+  color: #b42318;
+}
+
+.deleteButton:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.emptyState {
+  align-items: center;
+  color: #687078;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 36px 18px;
+  text-align: center;
+}
+
+.emptyState strong {
+  color: #1b1b1b;
+}
+
+.editor {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 18px;
+}
+
+.editor > .cardHeading {
+  width: 100%;
+}
+
+.generalSection,
+.appearanceCard {
+  margin: 0 18px;
+  padding: 18px;
+}
+
+.generalSection h3 {
+  margin-bottom: 18px;
+}
+
+.appearanceCard {
+  background: #fbfcfd;
+}
+
+.sectionHeading {
+  margin-bottom: 16px;
+}
+
+.sectionHeading h3 {
+  margin-bottom: 4px;
+}
+
+.sectionHeading p {
+  font-size: 12px;
+}
+
+.formGrid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.field > span,
+.toggleField span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+  background: #fff;
+  border: 1px solid #aab3ba;
+  border-radius: 4px;
+  box-sizing: border-box;
+  color: #1b1b1b;
+  font: inherit;
+  min-height: 38px;
+  padding: 8px 10px;
+  width: 100%;
+}
+
+.field input[type='file'] {
+  padding: 6px;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.field small {
+  color: #687078;
+  font-size: 11px;
+}
+
+.toggleField {
+  align-items: center;
+  align-self: end;
+  display: flex;
+  gap: 9px;
+  min-height: 38px;
+}
+
+.toggleField input {
+  accent-color: #176b87;
+  height: 16px;
+  width: 16px;
+}
+
+.fullWidth {
+  grid-column: 1 / -1;
+}
+
+.uploadPreview {
+  border: 1px solid #d9dee3;
+  border-radius: 4px;
+  height: 72px;
+  object-fit: contain;
+  padding: 4px;
+  width: 120px;
+}
+
+.formActions {
+  justify-content: flex-start;
+  margin: 0 18px;
+}
+
+.primaryButton,
+.secondaryButton {
+  border: 1px solid #176b87;
+  border-radius: 4px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  min-height: 38px;
+  padding: 8px 14px;
+}
+
+.primaryButton {
+  background: #176b87;
+  color: #fff;
+}
+
+.primaryButton:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.secondaryButton {
+  background: #fff;
+  color: #176b87;
+}
+
+.alertError,
+.alertSuccess {
+  border-radius: 5px;
+  margin: 0 0 16px;
+  padding: 12px 14px;
+}
+
+.alertError {
+  background: #fff1f0;
+  border: 1px solid #f2b8b5;
+  color: #8e1b13;
+}
+
+.alertSuccess {
+  background: #effaf3;
+  border: 1px solid #b6e2c5;
+  color: #17633a;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .pageHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .fullWidth {
+    grid-column: auto;
+  }
+
+  .generalSection,
+  .appearanceCard {
+    margin: 0 10px;
+    padding: 12px;
+  }
+}
